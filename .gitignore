@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local datasets and databases
+*.npz
+*.sqlite
+*.sqlite3
+*.db
+
+# Model checkpoints and generated results
+*.pt
+*.pth
+concept_outputs/
+kg_outputs/
+concept_metadata.json
+ramp_mz_query.reims.json
+
+# Experiment logs
+logs/
+wandb/
